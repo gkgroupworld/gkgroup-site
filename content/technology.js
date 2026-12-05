@@ -6,7 +6,7 @@ export const TECHNOLOGY_CONTENT = {
     "identityTitle": "Une division opérationnelle, un cadre juridique clair",
     "identity": [
       "GK GROUP est la marque et l’écosystème international, sans personnalité juridique propre.",
-      "GK GLOBAL GROUP SARL U est la société légalement constituée au Togo qui porte les activités de GKGT.",
+      "GK GLOBAL GROUP est la société légalement constituée au Togo qui porte les activités de GKGT.",
       "GK GLOBAL TECHNOLOGY (GKGT) est une division opérationnelle de cette société dédiée aux technologies et aux services informatiques. Elle ne constitue pas une société indépendante."
     ],
     "contents": "Découvrir nos trois domaines",
@@ -141,7 +141,7 @@ export const TECHNOLOGY_CONTENT = {
     "identityTitle": "An operational division with a clear legal framework",
     "identity": [
       "GK GROUP is the international brand and ecosystem, without legal personality of its own.",
-      "GK GLOBAL GROUP SARL U is the legally constituted company in Togo through which GKGT operates.",
+      "GK GLOBAL GROUP is the legally constituted company in Togo through which GKGT operates.",
       "GK GLOBAL TECHNOLOGY (GKGT) is an operational division of this company dedicated to technology and IT services. It is not a separate company."
     ],
     "contents": "Explore our three areas",

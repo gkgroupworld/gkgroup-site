@@ -5,7 +5,7 @@ export const PREMIUM_ACTIVITIES = {
     domains: [
       { id: "technology", logo: "gkgt", entity: "GK Global Technology · GKGT", href: "/gk-global-technology", title: "Technologies et solutions numériques",
         description: "GKGT accompagne les entreprises, les institutions et les organisations dans leurs besoins informatiques : maintien des équipements, infrastructures réseau et solutions adaptées aux usages professionnels.",
-        boundary: "GK Global Technology est une branche opérationnelle de GK GLOBAL GROUP SARL U au Togo. Le diagnostic et l’étude du besoin permettent de définir la prestation, les conditions d’intervention et les équipements appropriés.",
+        boundary: "GK Global Technology est une branche opérationnelle de GK GLOBAL GROUP au Togo. Le diagnostic et l’étude du besoin permettent de définir la prestation, les conditions d’intervention et les équipements appropriés.",
         groups: [
           { title: "Maintenance, diagnostic et assistance", description: "Identifier les dysfonctionnements et préparer une intervention adaptée, avec un accompagnement technique tenant compte de l’environnement de travail.", items: ["Maintenance informatique matérielle et logicielle", "Diagnostic, réparation et assistance technique"] },
           { title: "Réseaux et infrastructures", description: "Préparer la connexion des équipements et le fonctionnement des réseaux selon les contraintes et les usages de l’organisation.", items: ["Installation et maintenance de réseaux", "Solutions informatiques pour entreprises et institutions"] },
@@ -14,7 +14,7 @@ export const PREMIUM_ACTIVITIES = {
       },
       { id: "mobility", logo: "gkgm", entity: "GK Global Mobility · GKGM", href: "/gk-global-mobility", title: "Conseil et accompagnement en mobilité internationale",
         description: "GKGM aide les candidats et porteurs de projets à préparer leur mobilité internationale : clarification du parcours, organisation des documents et suivi des démarches auprès des interlocuteurs concernés.",
-        boundary: "GK Global Mobility est une branche de GK GLOBAL GROUP SARL U. Elle intervient en conseil et accompagnement, sans délivrer de visa. Les décisions de visa, d’admission et de recrutement relèvent des autorités, établissements et employeurs compétents ; aucun visa, emploi ou admission n’est garanti.",
+        boundary: "GK Global Mobility est une branche de GK GLOBAL GROUP. Elle intervient en conseil et accompagnement, sans délivrer de visa. Les décisions de visa, d’admission et de recrutement relèvent des autorités, établissements et employeurs compétents ; aucun visa, emploi ou admission n’est garanti.",
         groups: [
           { title: "Études internationales", description: "Construire un projet d’études cohérent avec le parcours et les objectifs du candidat, selon les exigences des établissements.", items: ["Orientation académique", "Recherche d’établissements et de programmes", "Préparation des dossiers d’admission", "Accompagnement administratif des étudiants"] },
           { title: "Mobilité professionnelle", description: "Préparer les candidatures et organiser les échanges avec les interlocuteurs professionnels, selon les opportunités et conditions confirmées.", items: ["Orientation vers les opportunités internationales", "Accompagnement des dossiers de recrutement", "Coordination avec les partenaires professionnels", "Préparation documentaire des candidats"] },
@@ -31,9 +31,9 @@ export const PREMIUM_ACTIVITIES = {
           { title: "Distribution et relations commerciales", description: "Étudier les besoins d’équipement et les possibilités de coopération commerciale selon les références, disponibilités et modalités confirmées.", items: ["Distribution d’équipements informatiques", "Développement des relations commerciales internationales"] },
         ],
       },
-      { id: "coordination", logo: "gk-nexus", entity: "GK Nexus · Plateforme internationale", href: "/gk-nexus", title: "Gestion et coordination de l’écosystème",
-        description: "GK Nexus est la plateforme internationale de gestion et de coordination de l’écosystème GK GROUP. Son rôle fonctionnel relie les entités et les projets sans créer de relation de propriété juridique entre les sociétés.",
-        boundary: "Ces fonctions définissent les missions de la plateforme, sans affirmer qu’elles sont toutes déjà opérationnelles. GK Nexus Sh.p.k. est le projet de société albanaise destiné à la porter : l’immatriculation est indiquée en cours dans le projet, sans justificatif confirmant son achèvement. Aucun lien de propriété ni participation au capital des autres sociétés n’est affirmé.",
+      { id: "coordination", logo: "gk-nexus", entity: "GK Nexus · Projet de plateforme internationale", href: "/gk-nexus", title: "Gestion et coordination de l’écosystème",
+        description: "GK NEXUS est un projet de plateforme internationale de gestion, de coordination et de développement stratégique de l’écosystème GK GROUP. Ses fonctions futures respecteront l’autonomie juridique et opérationnelle de chaque entité.",
+        boundary: "Ces fonctions constituent les attributions futures de GK NEXUS et ne commenceront qu’après l’immatriculation de GK Nexus Sh.p.k. en Albanie. GK Nexus Sh.p.k. est le projet de société albanaise destiné à la porter : l’immatriculation est indiquée en cours dans le projet, sans justificatif confirmant son achèvement. Aucun lien de propriété ni participation au capital des autres sociétés n’est affirmé.",
         groups: [
           { title: "Coordination internationale des activités", description: "Faciliter la mise en cohérence des échanges et des priorités selon le rôle, le périmètre et les moyens de chaque entité." },
           { title: "Gestion et suivi des projets", description: "Structurer les étapes, les informations et les points de suivi nécessaires à la préparation et à l’avancement des projets." },
@@ -51,7 +51,7 @@ export const PREMIUM_ACTIVITIES = {
     domains: [
       { id: "technology", logo: "gkgt", entity: "GK Global Technology · GKGT", href: "/gk-global-technology", title: "Technology and digital solutions",
         description: "GKGT supports businesses, institutions and organisations with their IT needs: maintaining equipment, network infrastructure and solutions suited to professional uses.",
-        boundary: "GK Global Technology is an operational division of GK GLOBAL GROUP SARL U in Togo. Diagnosis and assessment of requirements help define the service, intervention conditions and appropriate equipment.",
+        boundary: "GK Global Technology is an operational division of GK GLOBAL GROUP in Togo. Diagnosis and assessment of requirements help define the service, intervention conditions and appropriate equipment.",
         groups: [
           { title: "Maintenance, diagnosis and support", description: "Identify faults and prepare suitable interventions, with technical support that takes the working environment into account.", items: ["Hardware and software maintenance", "Diagnosis, repair and technical support"] },
           { title: "Networks and infrastructure", description: "Prepare equipment connectivity and network operation according to the organisation’s constraints and uses.", items: ["Network installation and maintenance", "IT solutions for businesses and institutions"] },
@@ -60,7 +60,7 @@ export const PREMIUM_ACTIVITIES = {
       },
       { id: "mobility", logo: "gkgm", entity: "GK Global Mobility · GKGM", href: "/gk-global-mobility", title: "International mobility consulting and support",
         description: "GKGM helps applicants and project owners prepare international mobility: clarifying pathways, organising documents and following up processes with the relevant parties.",
-        boundary: "GK Global Mobility is a division of GK GLOBAL GROUP SARL U. It provides advice and support and does not issue visas. Visa, admission and recruitment decisions rest with the relevant authorities, institutions and employers; no visa, job or admission is guaranteed.",
+        boundary: "GK Global Mobility is a division of GK GLOBAL GROUP. It provides advice and support and does not issue visas. Visa, admission and recruitment decisions rest with the relevant authorities, institutions and employers; no visa, job or admission is guaranteed.",
         groups: [
           { title: "International studies", description: "Build a study project aligned with the applicant’s background and goals, according to institutional requirements.", items: ["Academic guidance", "Institution and programme research", "Admission application preparation", "Administrative support for students"] },
           { title: "Professional mobility", description: "Prepare applications and organise exchanges with professional contacts according to confirmed opportunities and conditions.", items: ["Guidance towards international opportunities", "Recruitment application support", "Coordination with professional partners", "Candidate document preparation"] },
@@ -77,9 +77,9 @@ export const PREMIUM_ACTIVITIES = {
           { title: "Distribution and commercial relationships", description: "Assess equipment requirements and commercial cooperation opportunities according to confirmed specifications, availability and terms.", items: ["IT equipment distribution", "International commercial relationship development"] },
         ],
       },
-      { id: "coordination", logo: "gk-nexus", entity: "GK Nexus · International platform", href: "/gk-nexus", title: "Ecosystem management and coordination",
-        description: "GK Nexus is the international management and coordination platform for the GK GROUP ecosystem. Its functional role connects entities and projects without creating legal ownership relationships between companies.",
-        boundary: "These functions define the platform’s missions without asserting that all are already operational. GK Nexus Sh.p.k. is the proposed Albanian company intended to carry it: project information reports registration in progress, without a supporting document confirming completion. No ownership or equity interest in other companies is asserted.",
+      { id: "coordination", logo: "gk-nexus", entity: "GK Nexus · Proposed international platform", href: "/gk-nexus", title: "Ecosystem management and coordination",
+        description: "GK NEXUS is a proposed international management, coordination and strategic development platform for the GK GROUP ecosystem. Its future functions will respect each entity’s legal and operational autonomy.",
+        boundary: "These functions are the future responsibilities of GK NEXUS and will begin only after GK Nexus Sh.p.k. is registered in Albania. GK Nexus Sh.p.k. is the proposed Albanian company intended to carry it: project information reports registration in progress, without a supporting document confirming completion. No ownership or equity interest in other companies is asserted.",
         groups: [
           { title: "International activity coordination", description: "Help align exchanges and priorities according to each entity’s role, scope and resources." },
           { title: "Project management and monitoring", description: "Structure the stages, information and review points needed to prepare and advance projects." },

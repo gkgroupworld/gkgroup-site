@@ -7,7 +7,7 @@ export const PARTNERSHIP_CONTENT = {
     "identityTitle": "Des rôles définis, des échanges transparents",
     "identity": [
       "GK GROUP est une marque et un écosystème international, sans personnalité juridique propre. Les engagements doivent identifier la société compétente et habilitée à les porter.",
-      "GK GLOBAL GROUP SARL U est une société légalement constituée au Togo. GK Global Mobility (GKGM) et GK Global Technology (GKGT) sont ses divisions opérationnelles.",
+      "GK GLOBAL GROUP est une société légalement constituée au Togo. GK Global Mobility (GKGM) et GK Global Technology (GKGT) sont ses divisions opérationnelles.",
       "UAB GK EstTrade est une société établie en Lituanie. GK NEXUS Sh.p.k. reste un projet en cours d’immatriculation en Albanie ; GK Danube Trading DOO reste un projet en cours de constitution en Serbie."
     ],
     "whyTitle": "Pourquoi collaborer avec GK GROUP ?",
@@ -145,7 +145,7 @@ export const PARTNERSHIP_CONTENT = {
     "identityTitle": "Defined roles and transparent discussions",
     "identity": [
       "GK GROUP is an international brand and ecosystem, without legal personality of its own. Any commitment must identify the company competent and authorised to enter into it.",
-      "GK GLOBAL GROUP SARL U is a legally constituted company in Togo. GK Global Mobility (GKGM) and GK Global Technology (GKGT) are its operational divisions.",
+      "GK GLOBAL GROUP is a legally constituted company in Togo. GK Global Mobility (GKGM) and GK Global Technology (GKGT) are its operational divisions.",
       "UAB GK EstTrade is a company established in Lithuania. GK NEXUS Sh.p.k. remains a project with registration in progress in Albania; GK Danube Trading DOO remains a company formation project in Serbia."
     ],
     "whyTitle": "Why cooperate with GK GROUP?",

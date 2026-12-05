@@ -16,10 +16,10 @@ for (const lang of ["fr", "en"]) {
   assert.equal((togo.match(/data-entity-division=/g) || []).length, 2);
   assert.ok(togo.includes(lang === "fr" ? "ne constituent pas deux sociétés juridiquement indépendantes" : "not two legally independent companies"));
   for (const id of ["gkgt", "gkgm"]) assert.ok(togo.includes(`data-entity-division="${id}"`));
-  assert.ok(section("lithuania").includes(lang === "fr" ? "juridiquement distincte de GK GLOBAL GROUP SARL U" : "legally distinct from GK GLOBAL GROUP SARL U"));
+  assert.ok(section("lithuania").includes(lang === "fr" ? "juridiquement distincte de GK GLOBAL GROUP" : "legally distinct from GK GLOBAL GROUP"));
   assert.equal((main.match(/data-nexus-function/g) || []).length, 5);
   const nexus = section("nexus");
-  for (const text of lang === "fr" ? ["Plateforme internationale de gestion et de coordination", "achèvement non confirmé par un justificatif", "ne signifient pas que toutes sont déjà opérationnelles", "ni une propriété juridique ni une participation au capital"] : ["International management and coordination platform", "completion has not been confirmed", "do not imply that all are already operational", "neither legal ownership nor equity interests"]) assert.ok(nexus.includes(text), text);
+  for (const text of lang === "fr" ? ["Projet de plateforme internationale de gestion, de coordination et de développement stratégique", "achèvement non confirmé par un justificatif", "ne commenceront qu’après l’immatriculation", "aucun lien de propriété ni participation au capital"] : ["Proposed international management, coordination and strategic development platform", "completion has not been confirmed", "will begin only after GK Nexus Sh.p.k. is registered", "no ownership or equity relationship is represented"]) assert.ok(nexus.includes(text), text);
   const serbia = section("serbia");
   assert.ok(serbia.includes(lang === "fr" ? "En constitution" : "In formation"));
   assert.ok(!serbia.includes("<img"), "No invented Serbian logo");

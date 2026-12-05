@@ -1,5 +1,5 @@
 export const CONTACT = {
-  legalName: "GK GLOBAL GROUP SARLU",
+  legalName: "GK GLOBAL GROUP",
   location: "Lomé, Togo — Adidogomé-Soviépé",
   phone: "+228 90 50 36 35", phoneHref: "tel:+22890503635",
   whatsapp: "+228 90 55 98 88", whatsappHref: "https://wa.me/22890559888",
@@ -173,7 +173,7 @@ export const NEXUS_CONTENT = {
           "text": "Projet de développement de relations commerciales et d’opportunités en Serbie et dans sa région ; constitution de la société en cours."
         },
         {
-          "name": "GK GLOBAL GROUP SARLU",
+          "name": "GK GLOBAL GROUP",
           "text": "Coordination institutionnelle, reporting, mise en œuvre des orientations du groupe et développement depuis le Togo."
         }
       ],
@@ -188,12 +188,12 @@ export const NEXUS_CONTENT = {
       "title": "Connecter. Coordonner. Développer.",
       "entities": "Découvrir nos entités",
       "contact": "Nous contacter",
-      "description": "Pour échanger sur le projet GK NEXUS, utilisez les coordonnées officielles de GK GLOBAL GROUP SARL U au Togo."
+      "description": "Pour échanger sur le projet GK NEXUS, utilisez les coordonnées officielles de GK GLOBAL GROUP au Togo."
     },
     "identityTitle": "Un projet, un statut institutionnel clair",
     "identity": [
       "GK GROUP est la marque et l’écosystème international, sans personnalité juridique propre.",
-      "GK GLOBAL GROUP SARL U est une société légalement constituée au Togo, avec ses divisions opérationnelles GKGT et GKGM.",
+      "GK GLOBAL GROUP est une société légalement constituée au Togo, avec ses divisions opérationnelles GKGT et GKGM.",
       "GK NEXUS Sh.p.k. est un projet distinct en Albanie. Sa future mise en œuvre reste soumise à son immatriculation ; elle n’est pas présentée comme une société enregistrée ou opérationnelle."
     ],
     "contents": "Explorer le projet GK NEXUS"
@@ -302,7 +302,7 @@ export const NEXUS_CONTENT = {
           "text": "Project for developing commercial relationships and opportunities in Serbia and the region; company formation in progress."
         },
         {
-          "name": "GK GLOBAL GROUP SARLU",
+          "name": "GK GLOBAL GROUP",
           "text": "Institutional coordination, reporting, implementation of group directions and development from Togo."
         }
       ],
@@ -317,12 +317,12 @@ export const NEXUS_CONTENT = {
       "title": "Connect. Coordinate. Develop.",
       "entities": "Discover our entities",
       "contact": "Contact us",
-      "description": "To discuss the GK NEXUS project, use GK GLOBAL GROUP SARL U’s official contact details in Togo."
+      "description": "To discuss the GK NEXUS project, use GK GLOBAL GROUP’s official contact details in Togo."
     },
     "identityTitle": "A project with a clear institutional status",
     "identity": [
       "GK GROUP is the international brand and ecosystem, without legal personality of its own.",
-      "GK GLOBAL GROUP SARL U is a legally constituted company in Togo, with its operational divisions GKGT and GKGM.",
+      "GK GLOBAL GROUP is a legally constituted company in Togo, with its operational divisions GKGT and GKGM.",
       "GK NEXUS Sh.p.k. is a distinct project in Albania. Its future implementation remains subject to registration; it is not presented as a registered or operational company."
     ],
     "contents": "Explore the GK NEXUS project"
@@ -334,14 +334,14 @@ export const CONTACT_CONTENT = {
     hero: { title: "Entrons en contact", description: "Une question, un projet ou une opportunité de partenariat ? Échangez avec GK GROUP et identifions ensemble l’interlocuteur adapté à votre demande.", signature: "Building Trust. Connecting Opportunities." },
     details: { eyebrow: "Coordonnées", title: "GK GROUP", generalEmail: "Email général", institutionalEmail: "Contact institutionnel", call: "Appeler", whatsapp: "WhatsApp", whatsappMessage: "Bonjour GK GROUP, je souhaite obtenir des informations concernant vos services." },
     form: { eyebrow: "Votre demande", title: "Parlez-nous de votre projet", intro: "Les champs marqués d’un astérisque sont obligatoires.", fields: { name: "Nom complet", email: "Email", phone: "Téléphone", country: "Pays", organisation: "Société / Organisation", subject: "Objet", area: "Domaine concerné", message: "Message" }, options: ["Technology & Digital Solutions", "Mobilité internationale", "Commerce international & Import-Export", "Business Development", "Strategic Consulting", "Partenariat", "Autre demande"], submit: "Envoyer via WhatsApp", emailAlternative: "Préférer l’email", whatsappInfo: "En choisissant WhatsApp, les informations saisies seront transférées vers WhatsApp afin que vous puissiez envoyer votre demande à GK GROUP.", privacy: "Les informations transmises via ce formulaire sont utilisées uniquement pour traiter votre demande. GK GROUP ne garantit ni visa, ni emploi, ni admission, ni résultat administratif ou commercial." },
-    routing: { eyebrow: "Trouver le bon interlocuteur", title: "Une orientation adaptée à votre demande", items: [{ id: "gkgt", name: "GK GLOBAL TECHNOLOGY (GKGT)", text: "Technology & Digital Solutions" }, { id: "gkgm", name: "GK GLOBAL MOBILITY (GKGM)", text: "International Mobility" }, { id: "uab-gk-esttrade", name: "UAB GK EstTrade", text: "International Trade & Sourcing / échanges Europe–Afrique" }, { id: "gk-danube-trading", name: "GK Danube Trading DOO", text: "International Trade & Development / Projet Serbie en cours de constitution" }, { id: "gk-nexus", name: "GK NEXUS", text: "Projet GK NEXUS Sh.p.k. — immatriculation en cours ; coordination et développement envisagés après immatriculation" }, { id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP SARLU", text: "Questions institutionnelles et corporate au Togo" }] },
+    routing: { eyebrow: "Trouver le bon interlocuteur", title: "Une orientation adaptée à votre demande", items: [{ id: "gkgt", name: "GK GLOBAL TECHNOLOGY (GKGT)", text: "Technology & Digital Solutions" }, { id: "gkgm", name: "GK GLOBAL MOBILITY (GKGM)", text: "International Mobility" }, { id: "uab-gk-esttrade", name: "UAB GK EstTrade", text: "International Trade & Sourcing / échanges Europe–Afrique" }, { id: "gk-danube-trading", name: "GK Danube Trading DOO", text: "International Trade & Development / Projet Serbie en cours de constitution" }, { id: "gk-nexus", name: "GK NEXUS", text: "Projet GK NEXUS Sh.p.k. — immatriculation en cours ; coordination et développement envisagés après immatriculation" }, { id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP", text: "Questions institutionnelles et corporate au Togo" }] },
     partnership: { title: "Construisons des opportunités ensemble", description: "GK GROUP développe des relations avec des entreprises, institutions, fournisseurs, établissements et partenaires internationaux autour de projets technologiques, de mobilité, de commerce, de développement d’affaires et de coopération stratégique.", cta: "Proposer un partenariat" },
   },
   en: {
     hero: { title: "Let’s Connect", description: "Have a question, a project or a partnership opportunity? Connect with GK GROUP and let us identify the right point of contact for your request.", signature: "Building Trust. Connecting Opportunities." },
     details: { eyebrow: "Contact details", title: "GK GROUP", generalEmail: "General Email", institutionalEmail: "Institutional Contact", call: "Call", whatsapp: "WhatsApp", whatsappMessage: "Hello GK GROUP, I would like to get information about your services." },
     form: { eyebrow: "Your inquiry", title: "Tell us about your project", intro: "Fields marked with an asterisk are required.", fields: { name: "Full name", email: "Email", phone: "Phone", country: "Country", organisation: "Company / Organisation", subject: "Subject", area: "Area of interest", message: "Message" }, options: ["Technology & Digital Solutions", "International Mobility", "International Trade & Import-Export", "Business Development", "Strategic Consulting", "Partnership", "Other inquiry"], submit: "Send via WhatsApp", emailAlternative: "Prefer Email", whatsappInfo: "By choosing WhatsApp, the information entered will be transferred to WhatsApp so you can send your inquiry to GK GROUP.", privacy: "Information submitted through this form is used only to process your inquiry. GK GROUP does not guarantee visas, employment, admission, administrative approvals or commercial outcomes." },
-    routing: { eyebrow: "Find the Right Contact", title: "Guidance adapted to your inquiry", items: [{ id: "gkgt", name: "GK GLOBAL TECHNOLOGY (GKGT)", text: "Technology & Digital Solutions" }, { id: "gkgm", name: "GK GLOBAL MOBILITY (GKGM)", text: "International Mobility" }, { id: "uab-gk-esttrade", name: "UAB GK EstTrade", text: "International Trade & Sourcing / Europe–Africa trade" }, { id: "gk-danube-trading", name: "GK Danube Trading DOO", text: "International Trade & Development / Serbia company formation project" }, { id: "gk-nexus", name: "GK NEXUS", text: "GK NEXUS Sh.p.k. project — registration in progress; intended coordination and development following registration" }, { id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP SARLU", text: "Institutional and corporate matters in Togo" }] },
+    routing: { eyebrow: "Find the Right Contact", title: "Guidance adapted to your inquiry", items: [{ id: "gkgt", name: "GK GLOBAL TECHNOLOGY (GKGT)", text: "Technology & Digital Solutions" }, { id: "gkgm", name: "GK GLOBAL MOBILITY (GKGM)", text: "International Mobility" }, { id: "uab-gk-esttrade", name: "UAB GK EstTrade", text: "International Trade & Sourcing / Europe–Africa trade" }, { id: "gk-danube-trading", name: "GK Danube Trading DOO", text: "International Trade & Development / Serbia company formation project" }, { id: "gk-nexus", name: "GK NEXUS", text: "GK NEXUS Sh.p.k. project — registration in progress; intended coordination and development following registration" }, { id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP", text: "Institutional and corporate matters in Togo" }] },
     partnership: { title: "Building Opportunities Together", description: "GK GROUP develops relationships with companies, institutions, suppliers, educational organizations and international partners across technology, mobility, trade, business development and strategic cooperation.", cta: "Partnership Inquiry" },
   },
 };
@@ -387,7 +387,7 @@ export const NEWS_ITEMS = [
           "Dans un monde où les échanges économiques, les compétences et les innovations circulent au-delà des frontières, le développement international repose de plus en plus sur la coopération et la complémentarité des expertises.",
           "GK GROUP poursuit une vision entrepreneuriale destinée à créer des connexions entre les entreprises, les marchés, les talents et les opportunités professionnelles.",
           "Cette ambition s'appuie sur plusieurs domaines complémentaires : les technologies et services informatiques, le commerce international, le conseil en mobilité et la coordination des projets.",
-          "Au Togo, GK GLOBAL GROUP SARL U constitue une société légalement établie, avec ses branches GK Global Technology et GK Global Mobility.",
+          "Au Togo, GK GLOBAL GROUP constitue une société légalement établie, avec ses branches GK Global Technology et GK Global Mobility.",
           "En Lituanie, UAB GK EstTrade contribue au développement de la dimension commerciale internationale de l'écosystème.",
           "GK Nexus représente une plateforme de coordination internationale associée au projet albanais, tandis que GK Danube Trading DOO demeure un projet de société en constitution en Serbie.",
           "Cette organisation reflète une volonté de développer progressivement des activités et des collaborations entre l'Afrique et l'Europe, tout en explorant les possibilités offertes par l'Asie, les Amériques et d'autres régions du monde.",
@@ -404,7 +404,7 @@ export const NEWS_ITEMS = [
           "In a world where economic exchanges, professional skills and innovation extend beyond borders, international development increasingly depends on cooperation and complementary expertise.",
           "GK GROUP pursues an entrepreneurial vision aimed at connecting businesses, markets, talent and professional opportunities.",
           "This ambition brings together several complementary fields: technology and IT services, international trade, mobility advisory services and project coordination.",
-          "In Togo, GK GLOBAL GROUP SARL U is a legally established company operating through GK Global Technology and GK Global Mobility.",
+          "In Togo, GK GLOBAL GROUP is a legally established company operating through GK Global Technology and GK Global Mobility.",
           "In Lithuania, UAB GK EstTrade contributes to the international commercial dimension of the ecosystem.",
           "GK Nexus represents an international coordination platform associated with the Albanian development project, while GK Danube Trading DOO remains a company formation project in Serbia.",
           "This structure reflects an ambition to progressively develop activities and cooperation between Africa and Europe while exploring opportunities across Asia, the Americas and other world regions.",
@@ -436,7 +436,7 @@ export const NEWS_ITEMS = [
         "summary": "Découvrez les activités de GK Global Technology dans la maintenance informatique, les réseaux, les équipements et les solutions numériques destinées aux professionnels.",
         "body": [
           "À l'heure où les technologies numériques occupent une place essentielle dans le fonctionnement des entreprises et des organisations, la fiabilité des équipements et des infrastructures informatiques représente un enjeu majeur.",
-          "GK Global Technology (GKGT), branche de GK GLOBAL GROUP SARL U au Togo, développe ses activités autour de l'assistance technique, de la maintenance informatique et des solutions adaptées aux besoins des professionnels.",
+          "GK Global Technology (GKGT), branche de GK GLOBAL GROUP au Togo, développe ses activités autour de l'assistance technique, de la maintenance informatique et des solutions adaptées aux besoins des professionnels.",
           "Son expertise couvre notamment le diagnostic et la réparation des équipements informatiques, l'installation et la maintenance des logiciels, la configuration des réseaux ainsi que l'accompagnement technique des utilisateurs.",
           "GKGT intervient également dans la fourniture d'équipements et d'accessoires informatiques, avec une attention particulière portée à la qualité, à la fonctionnalité et à l'adéquation des solutions proposées.",
           "L'activité s'inscrit dans une démarche visant à prolonger la durée d'utilisation des équipements lorsque leur reconditionnement est techniquement approprié, tout en contribuant à une gestion plus responsable des ressources informatiques.",
@@ -450,7 +450,7 @@ export const NEWS_ITEMS = [
         "summary": "Discover GK Global Technology's activities in IT maintenance, networking, equipment and digital solutions for professional users.",
         "body": [
           "As digital technologies become increasingly essential to the daily operations of businesses and organizations, reliable IT equipment and infrastructure are more important than ever.",
-          "GK Global Technology (GKGT), a branch of GK GLOBAL GROUP SARL U in Togo, develops its activities around technical assistance, IT maintenance and solutions tailored to professional needs.",
+          "GK Global Technology (GKGT), a branch of GK GLOBAL GROUP in Togo, develops its activities around technical assistance, IT maintenance and solutions tailored to professional needs.",
           "Its expertise includes computer diagnostics and repairs, software installation and maintenance, network configuration and technical support for users.",
           "GKGT also provides IT equipment and accessories, with particular attention to quality, functionality and the suitability of proposed solutions.",
           "Its activities include extending the useful life of equipment through refurbishment where technically appropriate, contributing to a more responsible approach to IT resources.",
@@ -567,13 +567,13 @@ export const NEWS_ITEMS = [
         summary: "GK Global Mobility accompagne les étudiants, les professionnels et les entrepreneurs dans la préparation de leurs projets de mobilité internationale, grâce à une approche personnalisée et structurée.",
         body: [
           "Dans un environnement où les études, les compétences et les activités économiques dépassent de plus en plus les frontières, GK Global Mobility (GKGM) développe une approche personnalisée du conseil en mobilité internationale.",
-          "Branche de GK GLOBAL GROUP SARL U, établie au Togo, GKGM accompagne les étudiants, les professionnels et les entrepreneurs dans la préparation et l'organisation de leurs projets internationaux.",
+          "Branche de GK GLOBAL GROUP, établie au Togo, GKGM accompagne les étudiants, les professionnels et les entrepreneurs dans la préparation et l'organisation de leurs projets internationaux.",
           "Ses domaines d'intervention comprennent notamment l'orientation vers les études à l'étranger, l'accompagnement documentaire, la coordination avec les partenaires spécialisés et le conseil relatif aux projets de mobilité professionnelle.",
           "GKGM s'intéresse également à la mobilité entrepreneuriale, en orientant les porteurs de projets vers les informations et les interlocuteurs pertinents pour leurs démarches d'implantation internationale.",
           "L'approche repose sur l'analyse des besoins, la préparation des dossiers, la transparence et le suivi des démarches, dans le respect des réglementations applicables.",
           "GK Global Mobility ne délivre pas de visas et ne garantit ni admission, ni emploi, ni autorisation de séjour. Les décisions relèvent exclusivement des établissements, employeurs et autorités compétents.",
           "À travers ses activités, GKGM entend faciliter l'accès à une information structurée et contribuer à une mobilité internationale mieux préparée.",
-          "GK Global Mobility — Une branche de GK GLOBAL GROUP SARL U.",
+          "GK Global Mobility — Une branche de GK GLOBAL GROUP.",
         ],
       },
       en: {
@@ -581,13 +581,13 @@ export const NEWS_ITEMS = [
         summary: "GK Global Mobility supports students, professionals and entrepreneurs in preparing their international mobility projects through a personalized and structured approach.",
         body: [
           "As education, professional skills, and business activities increasingly cross borders, GK Global Mobility (GKGM) is developing a personalized approach to international mobility advisory services.",
-          "As a branch of GK GLOBAL GROUP SARL U in Togo, GKGM supports students, professionals, and entrepreneurs in preparing and organizing their international projects.",
+          "As a branch of GK GLOBAL GROUP in Togo, GKGM supports students, professionals, and entrepreneurs in preparing and organizing their international projects.",
           "Its services include international education guidance, document preparation support, coordination with specialized partners, and advice related to professional mobility projects.",
           "GKGM also addresses entrepreneurial mobility by helping project holders identify relevant information and qualified contacts for international business establishment procedures.",
           "Its approach emphasizes needs assessment, document preparation, transparency, and procedural guidance in accordance with applicable regulations.",
           "GK Global Mobility does not issue visas or guarantee admission, employment, or residence authorization. Decisions remain the responsibility of the relevant institutions, employers, and authorities.",
           "Through its services, GKGM aims to make international mobility information more accessible and help individuals prepare their projects more effectively.",
-          "GK Global Mobility — A branch of GK GLOBAL GROUP SARL U.",
+          "GK Global Mobility — A branch of GK GLOBAL GROUP.",
         ],
       },
     },
@@ -606,7 +606,7 @@ export const NEWS_ITEMS = [
         body: [
           "GK GROUP poursuit le développement de sa vision entrepreneuriale internationale, fondée sur la coopération, l'innovation et la création de passerelles entre les marchés, les entreprises et les talents.",
           "Porté par le fondateur Edem Yawo Awutey, cet écosystème réunit des activités complémentaires dans les technologies, la mobilité internationale, le commerce et la coordination des projets.",
-          "Au Togo, GK GLOBAL GROUP SARL U constitue une société légalement établie, avec deux branches : GK Global Technology (GKGT), spécialisée dans les services informatiques et les solutions numériques, et GK Global Mobility (GKGM), dédiée au conseil et à l'accompagnement en mobilité internationale.",
+          "Au Togo, GK GLOBAL GROUP constitue une société légalement établie, avec deux branches : GK Global Technology (GKGT), spécialisée dans les services informatiques et les solutions numériques, et GK Global Mobility (GKGM), dédiée au conseil et à l'accompagnement en mobilité internationale.",
           "En Lituanie, UAB GK EstTrade contribue au développement de la dimension commerciale internationale de l'écosystème, notamment à travers l'import-export, le sourcing et les relations B2B.",
           "GK Nexus représente la plateforme de coordination internationale de GK GROUP, avec une orientation vers la gestion de projets, les partenariats et le développement des affaires. L'écosystème comprend également le projet GK Danube Trading DOO en Serbie, actuellement en constitution.",
           "À travers cette organisation, GK GROUP ambitionne de développer des relations économiques et professionnelles durables entre l'Afrique, l'Europe, l'Asie, les Amériques et d'autres marchés internationaux.",
@@ -619,7 +619,7 @@ export const NEWS_ITEMS = [
         body: [
           "GK GROUP continues to develop its international entrepreneurial vision, built on cooperation, innovation and connections between markets, businesses and talent.",
           "Led by founder Edem Yawo Awutey, this ecosystem brings together complementary activities in technology, international mobility, trade and project coordination.",
-          "In Togo, GK GLOBAL GROUP SARL U is a legally established company with two branches: GK Global Technology (GKGT), specialising in IT services and digital solutions, and GK Global Mobility (GKGM), dedicated to advisory services and support for international mobility.",
+          "In Togo, GK GLOBAL GROUP is a legally established company with two branches: GK Global Technology (GKGT), specialising in IT services and digital solutions, and GK Global Mobility (GKGM), dedicated to advisory services and support for international mobility.",
           "In Lithuania, UAB GK EstTrade contributes to the ecosystem’s international commercial development, particularly through import-export, sourcing and B2B relationships.",
           "GK Nexus serves as GK GROUP’s international coordination platform, with a focus on project management, partnerships and business development. The ecosystem also includes the GK Danube Trading DOO project in Serbia, currently in the process of incorporation.",
           "Through this organisation, GK GROUP aims to develop lasting economic and professional relationships between Africa, Europe, Asia, the Americas and other international markets.",
@@ -661,7 +661,7 @@ export const ABOUT_CONTENT = {
     founder: { eyebrow: "Mot du fondateur", name: "Edem Yawo Awutey", role: "Fondateur & Directeur Général — GK GROUP", message: ["Notre ambition est de bâtir un écosystème international capable de créer des passerelles entre l’Afrique et le reste du monde. À travers nos activités dans la technologie, la mobilité internationale, le commerce et le développement d’affaires, nous souhaitons connecter les marchés, les entreprises, les talents et les opportunités au-delà des frontières — en Europe, en Asie, dans les Amériques et partout où de nouvelles collaborations peuvent être développées.", "GK GROUP porte ainsi une vision résolument mondiale : construire des relations durables, faciliter les échanges internationaux et créer de nouvelles opportunités entre les continents."], motto: "Global Business Without Borders", emailLabel: "Contact institutionnel", whatsappLabel: "WhatsApp GK GROUP", emailAria: "Contacter GK GROUP par email", whatsappAria: "Contacter GK GROUP via WhatsApp", photoAlt: "Edem Yawo Awutey, Fondateur et Directeur Général de GK GROUP" },
     mission: { eyebrow: "Notre mission", title: "Connecter, structurer et développer", items: ["Connecter les opportunités entre marchés.", "Structurer et développer des activités complémentaires.", "Faciliter les échanges Afrique–Europe.", "Développer des solutions en technologie, mobilité, commerce international, business development et conseil stratégique.", "Construire des partenariats durables."] },
     model: { eyebrow: "Modèle institutionnel", title: "Une coordination claire, des structures autonomes", description: "GK GROUP associe un pilotage coordonné à l’autonomie opérationnelle de ses structures, afin de renforcer leur complémentarité, le suivi des performances et le développement international progressif.", cta: "Découvrir notre architecture", principles: ["Gouvernance et pilotage coordonnés", "Autonomie opérationnelle des structures", "Complémentarité entre les entités", "Contrôle et suivi des performances", "Développement international progressif"] },
-    timeline: { eyebrow: "Notre évolution", title: "Une présence construite par étapes", items: [{ title: "Togo", text: "GK GLOBAL GROUP SARLU, société établie au Togo, développe ses activités à travers ses deux branches opérationnelles, GKGT et GKGM." }, { title: "Lituanie", text: "Présence internationale via UAB GK EstTrade, dédiée au commerce, au sourcing et au développement Europe–Afrique." }, { title: "Serbie", text: "Développement engagé à travers le projet GK Danube Trading DOO, dont la constitution est en cours." }, { title: "Albanie", text: "Projet GK NEXUS Sh.p.k. en Albanie, immatriculation en cours ; future plateforme de coordination et de développement international, sous réserve d’immatriculation." }] },
+    timeline: { eyebrow: "Notre évolution", title: "Une présence construite par étapes", items: [{ title: "Togo", text: "GK GLOBAL GROUP, société établie au Togo, développe ses activités à travers ses deux branches opérationnelles, GKGT et GKGM." }, { title: "Lituanie", text: "Présence internationale via UAB GK EstTrade, dédiée au commerce, au sourcing et au développement Europe–Afrique." }, { title: "Serbie", text: "Développement engagé à travers le projet GK Danube Trading DOO, dont la constitution est en cours." }, { title: "Albanie", text: "Projet GK NEXUS Sh.p.k. en Albanie, immatriculation en cours ; future plateforme de coordination et de développement international, sous réserve d’immatriculation." }] },
     domains: { eyebrow: "Nos domaines", title: "Cinq expertises complémentaires", cta: "Découvrir nos activités" },
     horizon: { eyebrow: "Horizon international", title: "Une vision géographique à long terme", description: "Au-delà de sa présence actuelle, GK GROUP envisage un horizon stratégique de long terme entre l’Afrique, l’Europe, les Amériques et l’Asie-Pacifique. Ces régions expriment une ambition de développement, et non des implantations opérationnelles actuelles." },
   },
@@ -672,23 +672,23 @@ export const ABOUT_CONTENT = {
     founder: { eyebrow: "Founder’s Message", name: "Edem Yawo Awutey", role: "Founder & Managing Director — GK GROUP", message: ["Our ambition is to build an international ecosystem capable of creating bridges between Africa and the rest of the world. Through our activities in technology, international mobility, trade and business development, we aim to connect markets, businesses, talent and opportunities across borders — in Europe, Asia, the Americas and wherever new international collaborations can be developed.", "GK GROUP therefore embraces a truly global vision: building lasting relationships, facilitating international exchanges and creating new opportunities across continents."], motto: "Global Business Without Borders", emailLabel: "Institutional contact", whatsappLabel: "GK GROUP WhatsApp", emailAria: "Contact GK GROUP by email", whatsappAria: "Contact GK GROUP via WhatsApp", photoAlt: "Edem Yawo Awutey, Founder and Managing Director of GK GROUP" },
     mission: { eyebrow: "Our mission", title: "Connect, structure and develop", items: ["Connect opportunities across markets.", "Structure and develop complementary activities.", "Facilitate Africa–Europe exchanges.", "Develop solutions in technology, mobility, international trade, business development and strategic consulting.", "Build lasting partnerships."] },
     model: { eyebrow: "Institutional model", title: "Clear coordination, autonomous structures", description: "GK GROUP combines coordinated steering with the operational autonomy of its structures to strengthen complementarity, performance oversight and progressive international development.", cta: "Discover our architecture", principles: ["Coordinated governance and steering", "Operational autonomy of structures", "Complementarity between entities", "Performance oversight and monitoring", "Progressive international development"] },
-    timeline: { eyebrow: "Our evolution", title: "A presence built step by step", items: [{ title: "Togo", text: "GK GLOBAL GROUP SARLU, a company established in Togo, develops its activities through its two operational branches, GKGT and GKGM." }, { title: "Lithuania", text: "International presence through UAB GK EstTrade, dedicated to trade, sourcing and Europe–Africa development." }, { title: "Serbia", text: "Development underway through the GK Danube Trading DOO project, with company formation in progress." }, { title: "Albania", text: "GK NEXUS Sh.p.k. is a proposed company in Albania with registration in progress, intended as a future coordination and international development platform subject to registration." }] },
+    timeline: { eyebrow: "Our evolution", title: "A presence built step by step", items: [{ title: "Togo", text: "GK GLOBAL GROUP, a company established in Togo, develops its activities through its two operational branches, GKGT and GKGM." }, { title: "Lithuania", text: "International presence through UAB GK EstTrade, dedicated to trade, sourcing and Europe–Africa development." }, { title: "Serbia", text: "Development underway through the GK Danube Trading DOO project, with company formation in progress." }, { title: "Albania", text: "GK NEXUS Sh.p.k. is a proposed company in Albania with registration in progress, intended as a future coordination and international development platform subject to registration." }] },
     domains: { eyebrow: "Our areas", title: "Five complementary areas of expertise", cta: "Discover our activities" },
     horizon: { eyebrow: "International horizon", title: "A long-term geographic vision", description: "Beyond its current presence, GK GROUP envisages a long-term strategic horizon across Africa, Europe, the Americas and Asia-Pacific. These regions express a development ambition, not current operational establishments." },
   },
 };
 
 export const ENTITIES = [
-  { id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP SARLU", kind: { fr: "Société établie au Togo, avec deux branches opérationnelles : GKGT et GKGM", en: "Company established in Togo, with two operational branches: GKGT and GKGM" }, location: "Lomé, Togo" },
-  { id: "gkgt", name: "GKGT — GK GLOBAL TECHNOLOGY", kind: { fr: "Branche opérationnelle Technology & IT de GK GLOBAL GROUP SARLU", en: "Technology & IT operational branch of GK GLOBAL GROUP SARLU" }, location: "Lomé, Togo" },
-  { id: "gkgm", name: "GKGM — GK GLOBAL MOBILITY", kind: { fr: "Branche opérationnelle International Mobility de GK GLOBAL GROUP SARLU", en: "International Mobility operational branch of GK GLOBAL GROUP SARLU" }, location: "Lomé, Togo" },
+  { id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP", kind: { fr: "Société établie au Togo, avec deux branches opérationnelles : GKGT et GKGM", en: "Company established in Togo, with two operational branches: GKGT and GKGM" }, location: "Lomé, Togo" },
+  { id: "gkgt", name: "GKGT — GK GLOBAL TECHNOLOGY", kind: { fr: "Branche opérationnelle Technology & IT de GK GLOBAL GROUP", en: "Technology & IT operational branch of GK GLOBAL GROUP" }, location: "Lomé, Togo" },
+  { id: "gkgm", name: "GKGM — GK GLOBAL MOBILITY", kind: { fr: "Branche opérationnelle International Mobility de GK GLOBAL GROUP", en: "International Mobility operational branch of GK GLOBAL GROUP" }, location: "Lomé, Togo" },
   { id: "gk-nexus", name: "GK NEXUS", kind: { fr: "Projet GK NEXUS Sh.p.k. en Albanie, immatriculation en cours ; future plateforme de coordination sous réserve d’immatriculation", en: "GK NEXUS Sh.p.k. project in Albania, registration in progress; future coordination platform subject to registration" }, location: null },
   { id: "uab-gk-esttrade", name: "UAB GK EstTrade", kind: { fr: "Société de l’écosystème GK GROUP établie en Lituanie : commerce international, sourcing, import-export et relations Europe–Afrique", en: "GK GROUP ecosystem company established in Lithuania: international trade, sourcing, import-export and Europe–Africa relations" }, location: "Lituanie" },
   { id: "gk-danube-trading", name: "GK Danube Trading DOO", kind: { fr: "Projet de société en cours de constitution en Serbie", en: "Company formation project in progress in Serbia" }, location: "Serbie" },
 ];
 
 export const ENTITY_LOGOS = {
-  "gk-global-group-sarlu": { src: "/brand/entities/gk-global-group-sarlu.png", alt: "Logo GK GLOBAL GROUP SARLU" },
+  "gk-global-group-sarlu": { src: "/brand/entities/gk-global-group-sarlu.png", alt: "Logo GK GLOBAL GROUP" },
   gkgt: { src: "/brand/entities/gk-global-technology.png", alt: "Logo GK GLOBAL TECHNOLOGY (GKGT)" },
   gkgm: { src: "/brand/entities/gk-global-mobility.png", alt: "Logo GK GLOBAL MOBILITY (GKGM)" },
   "gk-nexus": { src: "/brand/entities/gk-nexus.png", alt: "Logo GK NEXUS" },
@@ -697,9 +697,9 @@ export const ENTITY_LOGOS = {
 };
 
 export const ENTITY_DETAILS = {
-  "gk-global-group-sarlu": { domain: { fr: "Cadre institutionnel et coordination", en: "Institutional framework and coordination" }, role: { fr: "Société établie au Togo, GK GLOBAL GROUP SARLU développe ses activités à travers deux branches opérationnelles : GK GLOBAL TECHNOLOGY (GKGT) et GK GLOBAL MOBILITY (GKGM).", en: "A company established in Togo, GK GLOBAL GROUP SARLU develops its activities through two operational branches: GK GLOBAL TECHNOLOGY (GKGT) and GK GLOBAL MOBILITY (GKGM)." }, legal: { fr: { title: "Informations légales", entries: [{ label: "Forme juridique", value: "SARL U" }, { label: "RCCM", value: "TG-LFW-01-2026-B13-02457" }, { label: "NIF", value: "1002141706" }, { label: "Siège social", value: "Lomé, Togo" }] }, en: { title: "Legal Information", entries: [{ label: "Legal form", value: "SARL U" }, { label: "RCCM", value: "TG-LFW-01-2026-B13-02457" }, { label: "Tax ID (NIF)", value: "1002141706" }, { label: "Registered office", value: "Lomé, Togo" }] } } },
-  gkgt: { domain: { fr: "Technology & IT", en: "Technology & IT" }, role: { fr: "Branche opérationnelle de GK GLOBAL GROUP SARLU dédiée aux technologies, aux solutions informatiques, aux réseaux et aux services IT.", en: "Operational branch of GK GLOBAL GROUP SARLU dedicated to technology, IT solutions, networks and IT services." } },
-  gkgm: { domain: { fr: "International Mobility", en: "International Mobility" }, role: { fr: "Branche opérationnelle de GK GLOBAL GROUP SARLU dédiée au conseil et à l’accompagnement en mobilité internationale.", en: "Operational branch of GK GLOBAL GROUP SARLU dedicated to international mobility consulting and support." } },
+  "gk-global-group-sarlu": { domain: { fr: "Cadre institutionnel et coordination", en: "Institutional framework and coordination" }, role: { fr: "Société établie au Togo, GK GLOBAL GROUP développe ses activités à travers deux branches opérationnelles : GK GLOBAL TECHNOLOGY (GKGT) et GK GLOBAL MOBILITY (GKGM).", en: "A company established in Togo, GK GLOBAL GROUP develops its activities through two operational branches: GK GLOBAL TECHNOLOGY (GKGT) and GK GLOBAL MOBILITY (GKGM)." }, legal: { fr: { title: "Informations légales", entries: [{ label: "Forme juridique", value: "SARL U" }, { label: "RCCM", value: "TG-LFW-01-2026-B13-02457" }, { label: "NIF", value: "1002141706" }, { label: "Siège social", value: "Lomé, Togo" }] }, en: { title: "Legal Information", entries: [{ label: "Legal form", value: "SARL U" }, { label: "RCCM", value: "TG-LFW-01-2026-B13-02457" }, { label: "Tax ID (NIF)", value: "1002141706" }, { label: "Registered office", value: "Lomé, Togo" }] } } },
+  gkgt: { domain: { fr: "Technology & IT", en: "Technology & IT" }, role: { fr: "Branche opérationnelle de GK GLOBAL GROUP dédiée aux technologies, aux solutions informatiques, aux réseaux et aux services IT.", en: "Operational branch of GK GLOBAL GROUP dedicated to technology, IT solutions, networks and IT services." } },
+  gkgm: { domain: { fr: "International Mobility", en: "International Mobility" }, role: { fr: "Branche opérationnelle de GK GLOBAL GROUP dédiée au conseil et à l’accompagnement en mobilité internationale.", en: "Operational branch of GK GLOBAL GROUP dedicated to international mobility consulting and support." } },
   "gk-nexus": { domain: { fr: "Corporate & International Operations", en: "Corporate & International Operations" }, role: { fr: "Projet de société en Albanie dont l’immatriculation est en cours ; future plateforme de coordination et de développement international, sous réserve d’immatriculation.", en: "Proposed company in Albania with registration in progress; future coordination and international development platform, subject to registration." }, location: { fr: "Projet Albanie / immatriculation en cours", en: "Albania project / registration in progress" } },
   "uab-gk-esttrade": { domain: { fr: "Commerce international, sourcing et développement Europe–Afrique", en: "International trade, sourcing and Europe–Africa development" }, role: { fr: "Commerce international, sourcing, import-export et développement des relations Europe–Afrique au sein de l’écosystème GK GROUP.", en: "International trade, sourcing, import-export and development of Europe–Africa relations within the GK GROUP ecosystem." }, legal: { fr: { title: "Informations légales", entries: [{ label: "Forme juridique", value: "UAB (société à responsabilité limitée)" }, { label: "Code société", value: "306154150" }, { label: "Siège social", value: "Vilnius, Lithuania" }] }, en: { title: "Legal Information", entries: [{ label: "Legal form", value: "UAB (Private Limited Liability Company)" }, { label: "Company code", value: "306154150" }, { label: "Registered office", value: "Vilnius, Lithuania" }] } } },
   "gk-danube-trading": { domain: { fr: "Commerce et développement international", en: "Trade and international development" }, role: { fr: "Développement d’un projet d’implantation en Serbie et dans la région ; constitution de la société en cours, sans implantation juridique opérationnelle à ce stade.", en: "Development of a planned establishment in Serbia and the region; company formation is in progress, with no operational legal establishment at this stage." } },

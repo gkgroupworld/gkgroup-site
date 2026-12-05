@@ -6,7 +6,7 @@ export const MOBILITY_CONTENT = {
     "identityTitle": "Une branche, un cadre institutionnel clair",
     "identity": [
       "GK GROUP est une marque et un écosystème international, sans statut juridique propre à ce jour.",
-      "GK GLOBAL GROUP SARLU, de forme juridique SARL U, est la société établie au Togo qui porte les activités de GKGM.",
+      "GK GLOBAL GROUP, de forme juridique SARL U, est la société établie au Togo qui porte les activités de GKGM.",
       "GK GLOBAL MOBILITY (GKGM) est sa branche opérationnelle dédiée à la mobilité internationale. Elle ne constitue pas une société indépendante."
     ],
     "contents": "Explorer nos accompagnements",
@@ -92,7 +92,7 @@ export const MOBILITY_CONTENT = {
       "Prenez connaissance des prestations, des frais et des conditions écrites avant engagement."
     ],
     "contactTitle": "Parlons de votre projet",
-    "contactText": "Vous préparez un parcours international ou souhaitez explorer une coopération B2B ? Contactez GKGM via les coordonnées de GK GLOBAL GROUP SARLU.",
+    "contactText": "Vous préparez un parcours international ou souhaitez explorer une coopération B2B ? Contactez GKGM via les coordonnées de GK GLOBAL GROUP.",
     "project": "Discuter de mon projet",
     "partner": "Proposer une coopération B2B",
     "boundary": "Cadre et limites"
@@ -104,7 +104,7 @@ export const MOBILITY_CONTENT = {
     "identityTitle": "An operational branch with a clear institutional framework",
     "identity": [
       "GK GROUP is an international brand and ecosystem, currently without legal status of its own.",
-      "GK GLOBAL GROUP SARLU, with the legal form SARL U, is the company established in Togo through which GKGM operates.",
+      "GK GLOBAL GROUP, with the legal form SARL U, is the company established in Togo through which GKGM operates.",
       "GK GLOBAL MOBILITY (GKGM) is its operational branch dedicated to international mobility. It is not a separate company."
     ],
     "contents": "Explore our support",
@@ -190,7 +190,7 @@ export const MOBILITY_CONTENT = {
       "Read the written services, fees and terms before making a commitment."
     ],
     "contactTitle": "Tell us about your project",
-    "contactText": "Planning an international pathway or exploring B2B cooperation? Contact GKGM through GK GLOBAL GROUP SARLU’s existing contact details.",
+    "contactText": "Planning an international pathway or exploring B2B cooperation? Contact GKGM through GK GLOBAL GROUP’s existing contact details.",
     "project": "Discuss my project",
     "partner": "Propose B2B cooperation",
     "boundary": "Scope and limits"

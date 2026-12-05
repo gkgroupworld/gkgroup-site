@@ -19,7 +19,7 @@ for (const lang of ["fr", "en"]) {
       assert.ok(mobility.includes(lang === "fr" ? "aucun visa, emploi ou admission n’est garanti" : "no visa, job or admission is guaranteed"));
       const nexus = main.match(/<section\b[^>]*id="activity-coordination"[^>]*>(.*?)<\/section>/s)?.[1] || "";
       assert.equal((nexus.match(/data-activity-group/g) || []).length, 5);
-      assert.ok(nexus.includes(lang === "fr" ? "sans affirmer qu’elles sont toutes déjà opérationnelles" : "without asserting that all are already operational"));
+      assert.ok(nexus.includes(lang === "fr" ? "ne commenceront qu’après l’immatriculation" : "will begin only after GK Nexus Sh.p.k. is registered"));
       assert.ok(nexus.includes("GK Nexus Sh.p.k."));
       for (const href of ["/gk-global-technology", "/gk-global-mobility", "/gk-esttrade", "/gk-nexus"]) assert.ok(main.includes(`href="${href}?lang=${lang}"`));
     } else {
