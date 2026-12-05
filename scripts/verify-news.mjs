@@ -13,8 +13,8 @@ assert.deepEqual(NEWS_ITEMS.map(item => item.id), ["gkgroup-international-perspe
 const drafts = NEWS_ITEMS.filter(item => item.status === "draft");
 assert.equal(drafts.length, 0, "No unapproved article is published");
 const approvedBatchHashes = {
-  "gkgroup-international-perspectives": "30595df3b46c3d7f2376b6e5c9ce437ebf0b8d027a6ba41b396d928504c23bda",
-  "gkgt-it-expertise": "b6089b370f97952232563a98d2a038506b25f46401926c9b5c4114619651fe4b",
+  "gkgroup-international-perspectives": "b64a45d20357836841e4f3d0a55a8b74b0d4afe486b72991261edd2b08c143b5",
+  "gkgt-it-expertise": "5792ea6139204dec1e70d53f016c88ae8d137bfbe2749e794f52043f4adc3943",
   "esttrade-international-trade": "e5c4e00a53e31a60f22042238216ce6c6d6555e78e8af85c87626b48ce2761db"
 };
 for (const [id, hash] of Object.entries(approvedBatchHashes)) {
@@ -27,14 +27,14 @@ for (const [id, hash] of Object.entries(approvedBatchHashes)) {
   assert.equal(createHash("sha256").update(JSON.stringify(content)).digest("hex"), hash, "Approved bilingual text and links unchanged");
 }
 assert.deepEqual(getPublishedNews().map(item => item.id).sort(), NEWS_ITEMS.map(item => item.id).sort());
-assert.equal(createHash("sha256").update(JSON.stringify(NEWS_ITEMS.find(item => item.id === "gkgroup-international-ecosystem"))).digest("hex"), "fbe30c2a848fe575ab675fc6df04325724bb538590be5f1104d2c0b7a7642ea5", "First approved article remains identical");
+assert.equal(createHash("sha256").update(JSON.stringify(NEWS_ITEMS.find(item => item.id === "gkgroup-international-ecosystem"))).digest("hex"), "5739b8fbd5e269405f9f914b5f455e52fdd83360c090d2a0a0957fe363e1b9c6", "First approved article remains identical");
 const gkgm = NEWS_ITEMS.find(item => item.id === "gkgm-international-mobility");
 assert.equal(gkgm.status, "published");
 assert.equal(gkgm.publicationApproved, true);
 assert.equal(gkgm.date, "2026-10-15");
 assert.equal(gkgm.relatedEntity.href, "/gk-global-mobility");
 const { status: _status, publicationApproved: _approval, date: _date, ...approvedGkgm } = gkgm;
-assert.equal(createHash("sha256").update(JSON.stringify(approvedGkgm)).digest("hex"), "0e1724400b1373f43e514aa6f61916c3496abf7cd18b4338fd1ab43920811239", "Validated GKGM content and link remain identical");
+assert.equal(createHash("sha256").update(JSON.stringify(approvedGkgm)).digest("hex"), "93e17727c34cca290b1bac784e8540a6c193911fecec38bb4468c77292889cda", "Validated GKGM content and link remain identical");
 assert.equal(NEWS_CATEGORIES.length, 4);
 const nexus = NEWS_ITEMS.find(item => item.id === "gk-nexus-international-coordination");
 assert.equal(nexus.status, "published");

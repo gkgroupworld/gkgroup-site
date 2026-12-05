@@ -32,7 +32,7 @@ export const PREMIUM_ABOUT = {
     },
     organisation: {
       eyebrow: "Notre organisation internationale", title: "Une marque fédératrice, des identités distinctes.",
-      description: "GK GROUP est une marque internationale fédératrice, sans personnalité juridique propre actuellement. L’appartenance à son écosystème ne constitue pas une relation de détention juridique ou une participation au capital entre les sociétés.",
+      description: "GK GROUP est une marque internationale fédératrice, sans personnalité juridique propre. Au Togo, GK GLOBAL GROUP est une société de droit togolais constituée sous la forme d'une société à responsabilité limitée unipersonnelle (SARL U). Elle développe ses activités à travers deux divisions opérationnelles : GK Global Technology (GKGT) et GK Global Mobility (GKGM). En Lituanie, UAB GK EstTrade est une société juridiquement distincte. L'appartenance à l'écosystème GK GROUP n'implique pas de liens de participation au capital entre les sociétés.",
       link: "Comprendre notre architecture", discover: "Découvrir la structure", directory: "Consulter nos entités", platform: "Plateforme internationale de gestion et de coordination", planned: "Activités envisagées",
     },
     founder: { eyebrow: "Message du fondateur", name: "Edem Yawo Awutey", role: "Fondateur de GK GROUP", vision: "L’entrepreneuriat, la coopération internationale et des relations durables entre les continents sont au cœur de cette ambition.", photoAlt: "Edem Yawo Awutey, fondateur de GK GROUP" },
@@ -69,7 +69,7 @@ export const PREMIUM_ABOUT = {
     },
     organisation: {
       eyebrow: "Our international organisation", title: "A unifying brand, distinct identities.",
-      description: "GK GROUP is an international unifying brand, currently without legal personality of its own. Association with its ecosystem does not establish legal ownership or equity relationships between companies.",
+      description: "GK GROUP is an international unifying brand without legal personality of its own. In Togo, GK GLOBAL GROUP is a single-member limited liability company (SARL U) incorporated under Togolese law. It operates through two divisions: GK Global Technology (GKGT) and GK Global Mobility (GKGM). In Lithuania, UAB GK EstTrade is a legally distinct company. Membership in the GK GROUP ecosystem does not imply equity ownership relationships between the companies.",
       link: "Understand our structure", discover: "Explore the structure", directory: "View our entities", platform: "International management and coordination platform", planned: "Planned activities",
     },
     founder: { eyebrow: "Founder’s message", name: "Edem Yawo Awutey", role: "Founder of GK GROUP", vision: "Entrepreneurship, international cooperation and lasting relationships between continents are at the heart of this ambition.", photoAlt: "Edem Yawo Awutey, founder of GK GROUP" },

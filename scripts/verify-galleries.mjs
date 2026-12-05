@@ -47,23 +47,116 @@ for (const lang of ["fr", "en"]) {
   assert.ok(!about.includes('id="technical-archives"'));
   const mobility = await (await fetch(`${base}/gk-global-mobility?lang=${lang}`)).text();
   const record = mobility.match(/<section\b[^>]*id="track-record"[^>]*>(.*?)<\/section>/s)?.[1];
-  assert.equal((record?.match(/data-visa-result=/g) || []).length, 3);
-  assert.equal((record.match(/data-historical-result=/g) || []).length, 2);
-  assert.equal((record.match(/data-historical-visit=/g) || []).length, 5);
-  for (const destination of ["canada", "albania"]) assert.equal((record.match(new RegExp(`data-historical-result="${destination}"`, "g")) || []).length, 1);
-  for (const destination of ["china", "singapore", "malaysia", "ecuador", "barbados"]) assert.equal((record.match(new RegExp(`data-historical-visit="${destination}"`, "g")) || []).length, 1);
-  for (const phrase of (lang === "fr"
-    ? ["Plus de 50", "Environ 10", "Plusieurs dizaines", "Plus de 15", "Campus France", "Lituanie", "Barbade"]
-    : ["More than 50", "Approximately 10", "Several dozen", "More than 15", "Campus France", "Lithuania", "Barbados"])) assert.ok(record.includes(phrase), phrase);
-  assert.ok(record.includes(lang === "fr" ? "déclarés par GKGM" : "reported by GKGM"));
-  assert.ok(record.includes(lang === "fr" ? "pas comptabilisés comme des résultats supplémentaires" : "not counted as additional results"));
-  assert.ok(record.includes(lang === "fr" ? "Étudiants accompagnés dans leurs démarches Campus France" : "Students supported through the Campus France process"));
-  assert.ok(record.includes(lang === "fr" ? "Créations d’entreprises accompagnées" : "Business incorporations supported"));
-  assert.ok(record.includes(lang === "fr" ? "carte d’e-résidence estonienne" : "Estonian e-Residency card"));
+  assert.ok(record);
+
+  const expectedVisas = {
+    canada: lang === "fr" ? "Plus de 50" : "More than 50",
+    albania: lang === "fr" ? "Environ 10" : "Approximately 10",
+    china: lang === "fr" ? "Plusieurs dizaines" : "Several dozen",
+    singapore: lang === "fr" ? "Plus de 15" : "More than 15",
+    malaysia: "10",
+    ecuador: "12",
+    barbados: "7",
+    portugal: "3",
+    uk: "2",
+    indonesia: "1",
+  };
+
+  const visaCards = [...record.matchAll(
+    /<article\b[^>]*data-visa-result="([^"]+)"[^>]*>(.*?)<\/article>/gs
+  )];
+
+  assert.equal(visaCards.length, 10);
+
+  assert.deepEqual(
+    visaCards.map(m => m[1]).sort(),
+    Object.keys(expectedVisas).sort()
+  );
+
+  for (const [, id, card] of visaCards) {
+    const quantity = card.match(/<p\b[^>]*>(.*?)<\/p>/s)?.[1];
+    assert.equal(quantity, expectedVisas[id], id);
+
+    if (["china", "singapore", "malaysia", "ecuador", "barbados"].includes(id)) {
+      assert.ok(card.includes(lang === "fr"
+        ? "Visas de visite et de tourisme"
+        : "Visitor and tourism visas"), id);
+    }
+
+    if (id === "canada") {
+      assert.ok(card.includes(lang === "fr"
+        ? "pas comptabilisés comme des résultats supplémentaires"
+        : "not counted as additional results"));
+    }
+
+    if (id === "uk") assert.ok(card.includes("2025"));
+    if (id === "indonesia") assert.ok(card.includes("2026"));
+  }
+
+  assert.ok(!record.includes("data-historical-result="));
+  assert.ok(!record.includes("data-historical-visit="));
+
+  assert.ok(record.includes(lang === "fr"
+    ? "déclarés par GKGM" : "reported by GKGM"));
+
+  const student = record.match(
+    /<article\b[^>]*data-student-support[^>]*>(.*?)<\/article>/s
+  )?.[1];
+
+  assert.ok(student);
+  assert.match(student, /<p\b[^>]*>13<\/p>/);
+  assert.ok(student.includes(lang === "fr"
+    ? "Étudiants accompagnés dans leurs démarches Campus France"
+    : "Students supported through the Campus France process"));
+
+  const companies = [...record.matchAll(
+    /<li\b[^>]*data-company-formation="([^"]+)"[^>]*>(.*?)<\/li>/gs
+  )];
+
+  assert.equal(companies.length, 2);
+  assert.deepEqual(
+    companies.map(m => m[1]).sort(),
+    ["albania", "lithuania"]
+  );
+
+  for (const [, id, card] of companies) {
+    assert.match(card, /<span\b[^>]*>2<\/span>/, id);
+  }
+
+  assert.ok(record.includes(lang === "fr"
+    ? "Créations d’entreprises accompagnées"
+    : "Business incorporations supported"));
+
+  const residency = record.match(
+    /<article\b[^>]*data-eresidency-result[^>]*>(.*?)<\/article>/s
+  )?.[1];
+
+  assert.ok(residency);
+  assert.match(residency, /<p\b[^>]*>1<\/p>/);
+  assert.ok(residency.includes(lang === "fr"
+    ? "carte d’e-résidence estonienne"
+    : "Estonian e-Residency card"));
+
+  const permits = record.match(
+    /<div\b[^>]*data-work-permit-result[^>]*>(.*?)<\/div>/s
+  )?.[1];
+
+  assert.ok(permits);
+  assert.match(permits, /<p\b[^>]*>8<\/p>/);
+  assert.ok(permits.includes("2025–2026"));
+  assert.ok(permits.includes(lang === "fr"
+    ? "un permis de travail n’est pas un visa"
+    : "a work permit is not a visa"));
+
   assert.equal((record.match(/data-student-support/g) || []).length, 1);
-  assert.equal((record.match(/data-company-formation=/g) || []).length, 2);
   assert.equal((record.match(/data-eresidency-result/g) || []).length, 1);
-  assert.deepEqual([...record.matchAll(/<dd\b[^>]*>(\d+)<\/dd>/g)].map(m => Number(m[1])), [3, 2, 1, 8]);
+  assert.equal((record.match(/data-work-permit-result/g) || []).length, 1);
+  assert.equal((record.match(/data-mobility-partner/g) || []).length, 4);
+
+  assert.ok(record.includes(lang === "fr"
+    ? "ne garantissent aucun visa"
+    : "do not guarantee any visa"));
+
   for (const partner of ["Dalimit Global", "ApplyBoard", "Elec Work Agency", "Live &amp; Study in Europe"]) assert.ok(record.includes(partner));
 }
 const original = "16_IMG-20210728-WA0002(1).webp";

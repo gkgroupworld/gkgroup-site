@@ -70,7 +70,7 @@ for (const publicUrl of urls) {
   const entity = id => graph.find(node => node["@id"] === site + "/#" + id);
   assert.equal(entity("brand")["@type"], "Brand");
   const company = entity("gk-global-group");
-  assert.equal(company.legalName, "GK GLOBAL GROUP SARL U");
+  assert.equal(company.legalName, "GK GLOBAL GROUP");
   assert.equal(company.address.addressCountry, "TG");
   assert.deepEqual(company.department.map(ref => ref["@id"]).sort(), [site + "/#gk-global-mobility", site + "/#gk-global-technology"]);
   for (const id of ["gk-global-mobility", "gk-global-technology"]) assert.equal(entity(id).parentOrganization["@id"], company["@id"]);

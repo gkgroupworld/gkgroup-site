@@ -18,10 +18,10 @@ for (const locale of ["fr", "en"]) {
   assert.ok(main.includes(locale === "fr" ? "au Togo uniquement" : "in Togo only"));
   assert.equal((main.match(/data-architecture-platform="gk-nexus"/g) || []).length, 1);
   assert.ok(main.indexOf('data-architecture-platform="gk-nexus"') < main.indexOf('data-architecture-entity='));
-  assert.ok(main.includes(locale === "fr" ? "Plateforme internationale de gestion et de coordination de l’écosystème GK GROUP" : "International management and coordination platform for the GK GROUP ecosystem"));
+  assert.ok(main.includes(locale === "fr" ? "Projet de plateforme internationale de gestion, de coordination et de développement stratégique de l’écosystème GK GROUP" : "Proposed international management, coordination and strategic development platform for the GK GROUP ecosystem"));
   assert.ok(main.includes(locale === "fr" ? "Tirets dorés" : "Gold dashes"));
   assert.ok(main.includes(locale === "fr" ? "Points gris" : "Grey dots"));
-  assert.ok(main.includes(locale === "fr" ? "ne signifient pas que toutes sont déjà opérationnelles" : "do not imply that all are already operational"));
+  assert.ok(main.includes(locale === "fr" ? "ne commenceront qu’après l’immatriculation" : "will begin only after GK Nexus Sh.p.k. is registered"));
   const nexusProfile = main.match(/<article\b[^>]*id="profile-gk-nexus"[^>]*>(.*?)<\/article>/s)?.[1] || "";
   assert.equal((nexusProfile.match(/<li\b/g) || []).length, 5, "five platform functions");
   assert.ok(nexusProfile.includes("GK Nexus Sh.p.k."));

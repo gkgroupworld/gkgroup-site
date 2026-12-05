@@ -16,11 +16,11 @@ export const ARCHITECTURE_COPY = {
     diagramLabel: "Organigramme de l’écosystème international GK GROUP",
     legendBrand: "Points gris : appartenance à l’écosystème de marque GK GROUP, sans relation de détention juridique représentée.",
     legendCoordination: "Tirets dorés : liens de coordination fonctionnelle envisagés après l’immatriculation de GK Nexus Sh.p.k. ; aucun lien de propriété ni participation au capital n’est représenté.",
-    legendBranch: "Traits pleins : branches opérationnelles de GK GLOBAL GROUP SARL U, au Togo uniquement.",
+    legendBranch: "Traits pleins : branches opérationnelles de GK GLOBAL GROUP, au Togo uniquement.",
     branches: "Deux branches opérationnelles", detailsTitle: "Découvrez nos entités",
     detailsIntro: "Après son immatriculation, GK NEXUS aura vocation à assurer la gestion et la coordination internationale. Chaque entité conserve son identité et son périmètre propres. Seules GKGT et GKGM sont des branches de la société togolaise.",
     activities: "Domaines d’activité", planned: "Domaines envisagés", discover: "Découvrir la structure",
-    directory: "Consulter l’annuaire des entités", detailLink: "Voir la fiche", branchOf: "Branche de GK GLOBAL GROUP SARL U",
+    directory: "Consulter l’annuaire des entités", detailLink: "Voir la fiche", branchOf: "Branche de GK GLOBAL GROUP",
     principlesTitle: "Une organisation lisible, une ambition commune",
     principles: [
       ["Identités distinctes", "L’appartenance à la marque GK GROUP ne constitue pas, à elle seule, une relation de société mère à filiale."],
@@ -44,11 +44,11 @@ export const ARCHITECTURE_COPY = {
     diagramLabel: "GK GROUP international ecosystem chart",
     legendBrand: "Grey dots: association with the GK GROUP brand ecosystem; no legal ownership relationship is represented.",
     legendCoordination: "Gold dashes: functional coordination links envisaged after GK Nexus Sh.p.k. is registered; no ownership or equity interest is represented.",
-    legendBranch: "Solid lines: operational divisions of GK GLOBAL GROUP SARL U, in Togo only.",
+    legendBranch: "Solid lines: operational divisions of GK GLOBAL GROUP, in Togo only.",
     branches: "Two operational divisions", detailsTitle: "Explore Our Entities",
     detailsIntro: "Following its registration, GK NEXUS is intended to carry out international management and coordination. Each entity retains its own identity and scope. Only GKGT and GKGM are divisions of the Togolese company.",
     activities: "Areas of activity", planned: "Planned areas of activity", discover: "Explore this structure",
-    directory: "View the entity directory", detailLink: "View profile", branchOf: "Division of GK GLOBAL GROUP SARL U",
+    directory: "View the entity directory", detailLink: "View profile", branchOf: "Division of GK GLOBAL GROUP",
     principlesTitle: "A clear organisation, a shared ambition",
     principles: [
       ["Distinct identities", "Association with the GK GROUP brand does not, by itself, establish a parent–subsidiary relationship."],
@@ -60,10 +60,10 @@ export const ARCHITECTURE_COPY = {
 
 export const ARCHITECTURE_ENTITIES = [
   {
-    id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP SARL U", country: { fr: "Togo", en: "Togo" },
+    id: "gk-global-group-sarlu", name: "GK GLOBAL GROUP", country: { fr: "Togo", en: "Togo" },
     status: { fr: "Société légalement constituée", en: "Legally established company" },
     summary: { fr: "Société légalement constituée au Togo, portant les deux branches opérationnelles GKGT et GKGM.", en: "A legally established company in Togo, operating through the GKGT and GKGM divisions." },
-    description: { fr: "GK GLOBAL GROUP SARL U constitue le cadre juridique des activités togolaises de l’écosystème. Ses deux branches disposent de domaines d’intervention complémentaires au sein de la même société.", en: "GK GLOBAL GROUP SARL U provides the legal framework for the ecosystem’s Togolese activities. Its two divisions have complementary areas of expertise within the same company." },
+    description: { fr: "GK GLOBAL GROUP constitue le cadre juridique des activités togolaises de l’écosystème. Ses deux branches disposent de domaines d’intervention complémentaires au sein de la même société.", en: "GK GLOBAL GROUP provides the legal framework for the ecosystem’s Togolese activities. Its two divisions have complementary areas of expertise within the same company." },
     activities: { fr: ["Technologies et solutions numériques via GKGT", "Conseil et accompagnement en mobilité via GKGM"], en: ["Technology and digital solutions through GKGT", "Mobility consulting and support through GKGM"] },
     branches: ["gkgt", "gkgm"], href: "/entities",
   },
@@ -71,7 +71,7 @@ export const ARCHITECTURE_ENTITIES = [
     id: "uab-gk-esttrade", name: "UAB GK EstTrade", country: { fr: "Lituanie", en: "Lithuania" },
     status: { fr: "Société lituanienne distincte", en: "Distinct Lithuanian company" },
     summary: { fr: "Commerce international, import-export et équipements informatiques.", en: "International trade, import-export and IT equipment." },
-    description: { fr: "Société établie en Lituanie au sein de l’écosystème GK GROUP, juridiquement distincte de GK GLOBAL GROUP SARL U. Elle contribue aux relations commerciales entre marchés, notamment entre l’Europe et l’Afrique.", en: "A company established in Lithuania within the GK GROUP ecosystem, legally distinct from GK GLOBAL GROUP SARL U. It contributes to commercial relationships between markets, notably Europe and Africa." },
+    description: { fr: "Société établie en Lituanie au sein de l’écosystème GK GROUP, juridiquement distincte de GK GLOBAL GROUP. Elle contribue aux relations commerciales entre marchés, notamment entre l’Europe et l’Afrique.", en: "A company established in Lithuania within the GK GROUP ecosystem, legally distinct from GK GLOBAL GROUP. It contributes to commercial relationships between markets, notably Europe and Africa." },
     activities: { fr: ["Commerce international et import-export", "Sourcing et négoce", "Distribution d’équipements informatiques"], en: ["International trade and import-export", "Sourcing and trading", "IT equipment distribution"] }, href: "/gk-esttrade",
   },
   {
@@ -92,14 +92,14 @@ export const ARCHITECTURE_ENTITIES = [
     id: "gkgt", name: "GK Global Technology (GKGT)", shortName: "GKGT", country: { fr: "Togo", en: "Togo" }, branch: true,
     status: { fr: "Branche opérationnelle · Technologie", en: "Operational division · Technology" },
     summary: { fr: "Technologies, informatique et solutions numériques.", en: "Technology, IT and digital solutions." },
-    description: { fr: "Branche de GK GLOBAL GROUP SARL U dédiée aux technologies et aux services informatiques. GKGT intervient dans le périmètre juridique de la société togolaise, sans constituer une société indépendante.", en: "The technology and IT services division of GK GLOBAL GROUP SARL U. GKGT operates within the legal scope of the Togolese company and is not an independent company." },
+    description: { fr: "Branche de GK GLOBAL GROUP dédiée aux technologies et aux services informatiques. GKGT intervient dans le périmètre juridique de la société togolaise, sans constituer une société indépendante.", en: "The technology and IT services division of GK GLOBAL GROUP. GKGT operates within the legal scope of the Togolese company and is not an independent company." },
     activities: { fr: ["Maintenance et équipements informatiques", "Réseaux et infrastructures", "Solutions et services numériques"], en: ["IT maintenance and equipment", "Networks and infrastructure", "Digital solutions and services"] }, href: "/gk-global-technology",
   },
   {
     id: "gkgm", name: "GK Global Mobility (GKGM)", shortName: "GKGM", country: { fr: "Togo", en: "Togo" }, branch: true,
     status: { fr: "Branche opérationnelle · Mobilité", en: "Operational division · Mobility" },
     summary: { fr: "Conseil et accompagnement en mobilité internationale.", en: "International mobility consulting and support." },
-    description: { fr: "Branche de GK GLOBAL GROUP SARL U dédiée à la préparation des projets de mobilité internationale. Son accompagnement s’inscrit dans le périmètre de la société togolaise et des règles applicables à chaque démarche.", en: "The international mobility project preparation division of GK GLOBAL GROUP SARL U. Its support falls within the Togolese company’s scope and the rules applicable to each process." },
+    description: { fr: "Branche de GK GLOBAL GROUP dédiée à la préparation des projets de mobilité internationale. Son accompagnement s’inscrit dans le périmètre de la société togolaise et des règles applicables à chaque démarche.", en: "The international mobility project preparation division of GK GLOBAL GROUP. Its support falls within the Togolese company’s scope and the rules applicable to each process." },
     activities: { fr: ["Conseil en mobilité internationale", "Études et orientation", "Accompagnement des démarches de recrutement et administratives"], en: ["International mobility consulting", "Study planning and guidance", "Support with recruitment and administrative processes"] }, href: "/gk-global-mobility",
   },
 ];
